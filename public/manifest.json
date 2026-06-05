@@ -1,0 +1,24 @@
+{
+  "name": "Splitwise Clone",
+  "short_name": "Splitwise",
+  "description": "A mobile-first modern Splitwise clone to split bills, expenses, and settle debts easily.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#1cc29f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
